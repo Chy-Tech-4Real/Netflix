@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.codepen.io	TRUE	/	FALSE	1999999999	__cf_bm	OuJl2AfQcmXrHTyx6WD.QuptfJnsT_LqH_S1arGP1oE-1761051712-1.0.1.1-6x.5Xx6XZo0bz7DFf0XrgnX3b_rkkl_UNoo__RzUFPiJxG9M_4B98rfvxDF76vG0i3kNkO_CLGApCVbk28tq5FJbHHf4KC3DW2Y4N96aIpg
+codepen.io	TRUE	/	FALSE	1999999999	SameSite	None
+jetbrains.com	TRUE	/	FALSE	1999999999	cf_country-region	NG-RI
+
